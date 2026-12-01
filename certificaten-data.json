@@ -8325,16 +8325,6 @@
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
   },
-  "WB-2026-00268-M5A2": {
-    "naam": "Mona Alipour Amirabad",
-    "geboortedatum": "16-09-1984",
-    "cursus": "Professionele Weerbaarheid",
-    "certificaatnummer": "WB-2026-00268",
-    "behaald": "04-12-2026",
-    "geldig_tot": "04-12-2027",
-    "instructeur": "Ilias El Allati",
-    "plaats": "Utrecht"
-  },
   "BHV-2026-00606-M5A2": {
     "naam": "Mona Alipour Amirabad",
     "geboortedatum": "16-09-1984",
@@ -8342,6 +8332,16 @@
     "certificaatnummer": "BHV-2026-00606",
     "behaald": "10-12-2026",
     "geldig_tot": "10-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "AGR-2026-00044-M5A2": {
+    "naam": "Mona Alipour Amirabad",
+    "geboortedatum": "16-09-1984",
+    "cursus": "Agressiehantering",
+    "certificaatnummer": "AGR-2026-00044",
+    "behaald": "04-12-2026",
+    "geldig_tot": "04-12-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
   }
