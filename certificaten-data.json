@@ -6990,7 +6990,9 @@
     "behaald": "06-11-2026",
     "geldig_tot": "06-11-2027",
     "instructeur": "Ilias El Allati",
-    "plaats": "Utrecht"
+    "plaats": "Utrecht",
+    "status": "inactief",
+    "opmerking": "Op non-actief gezet op 02-12-2026"
   },
   "EPI-2026-00265-G3J7": {
     "naam": "Gadisha El Jirari",
@@ -7000,7 +7002,9 @@
     "behaald": "06-11-2026",
     "geldig_tot": "06-11-2027",
     "instructeur": "Wendy Tiemens",
-    "plaats": "Utrecht"
+    "plaats": "Utrecht",
+    "status": "inactief",
+    "opmerking": "Op non-actief gezet op 02-12-2026"
   },
   "MED-2026-00269-G3J7": {
     "naam": "Gadisha El Jirari",
@@ -7010,7 +7014,9 @@
     "behaald": "09-11-2026",
     "geldig_tot": "09-11-2027",
     "instructeur": "Wendy Tiemens",
-    "plaats": "Utrecht"
+    "plaats": "Utrecht",
+    "status": "inactief",
+    "opmerking": "Op non-actief gezet op 02-12-2026"
   },
   "INS-2026-00061-G3J7": {
     "naam": "Gadisha El Jirari",
@@ -7020,7 +7026,9 @@
     "behaald": "09-11-2026",
     "geldig_tot": "09-11-2027",
     "instructeur": "Wendy Tiemens",
-    "plaats": "Utrecht"
+    "plaats": "Utrecht",
+    "status": "inactief",
+    "opmerking": "Op non-actief gezet op 02-12-2026"
   },
   "BHV-2026-00565-L6L6": {
     "naam": "Lowuina Lopes",
