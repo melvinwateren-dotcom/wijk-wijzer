@@ -8402,5 +8402,25 @@
     "geldig_tot": "01-12-2027",
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
+  },
+  "BHV-2026-00608-I1B9": {
+    "naam": "Islam Bargoual",
+    "geboortedatum": "16-09-2001",
+    "cursus": "BHV / Bedrijfshulpverlening",
+    "certificaatnummer": "BHV-2026-00608",
+    "behaald": "02-12-2026",
+    "geldig_tot": "02-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "DEW-2026-00036-I1B9": {
+    "naam": "Islam Bargoual",
+    "geboortedatum": "16-09-2001",
+    "cursus": "De-escalerend Werken",
+    "certificaatnummer": "DEW-2026-00036",
+    "behaald": "02-12-2026",
+    "geldig_tot": "02-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
   }
 }
