@@ -8452,5 +8452,45 @@
     "geldig_tot": "02-12-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
+  },
+  "BHV-2026-00610-Y5T2": {
+    "naam": "Yassine Taouache",
+    "geboortedatum": "09-06-1997",
+    "cursus": "BHV / Bedrijfshulpverlening",
+    "certificaatnummer": "BHV-2026-00610",
+    "behaald": "23-11-2026",
+    "geldig_tot": "23-11-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "WB-2026-00270-Y5T2": {
+    "naam": "Yassine Taouache",
+    "geboortedatum": "09-06-1997",
+    "cursus": "Professionele Weerbaarheid",
+    "certificaatnummer": "WB-2026-00270",
+    "behaald": "23-11-2026",
+    "geldig_tot": "23-11-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "EHBO-2026-00019-Y5T2": {
+    "naam": "Yassine Taouache",
+    "geboortedatum": "09-06-1997",
+    "cursus": "Eerste Hulp Bij Ongelukken (EHBO)",
+    "certificaatnummer": "EHBO-2026-00019",
+    "behaald": "30-11-2026",
+    "geldig_tot": "30-11-2028",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "MED-2026-00292-Y5T2": {
+    "naam": "Yassine Taouache",
+    "geboortedatum": "09-06-1997",
+    "cursus": "Medicatie & Medicatieveiligheid",
+    "certificaatnummer": "MED-2026-00292",
+    "behaald": "30-11-2026",
+    "geldig_tot": "30-11-2027",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
   }
 }
