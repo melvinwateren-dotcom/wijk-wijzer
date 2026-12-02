@@ -8374,5 +8374,25 @@
     "geldig_tot": "25-11-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
+  },
+  "INS-2026-00066-G5M8": {
+    "naam": "Gloria Mulaja",
+    "geboortedatum": "04-04-1998",
+    "cursus": "Diabeteszorg",
+    "certificaatnummer": "INS-2026-00066",
+    "behaald": "01-12-2026",
+    "geldig_tot": "01-12-2027",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
+  },
+  "EPI-2026-00274-G5M8": {
+    "naam": "Gloria Mulaja",
+    "geboortedatum": "04-04-1998",
+    "cursus": "Epilepsiezorg",
+    "certificaatnummer": "EPI-2026-00274",
+    "behaald": "01-12-2026",
+    "geldig_tot": "01-12-2027",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
   }
 }
