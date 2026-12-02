@@ -8432,5 +8432,15 @@
     "geldig_tot": "02-12-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
+  },
+  "VTV-2026-00052-S6M3": {
+    "naam": "Samira Mobarak",
+    "geboortedatum": "14-09-1986",
+    "cursus": "Verpleegtechnische Vaardigheden",
+    "certificaatnummer": "VTV-2026-00052",
+    "behaald": "07-12-2026",
+    "geldig_tot": "07-12-2028",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
   }
 }
