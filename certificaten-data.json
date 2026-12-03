@@ -8532,5 +8532,25 @@
     "geldig_tot": "03-12-2027",
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
+  },
+  "WB-2026-00271-S6D4": {
+    "naam": "Salma Drissi",
+    "geboortedatum": "21-04-2004",
+    "cursus": "Agressie & Weerbaarheid",
+    "certificaatnummer": "WB-2026-00271",
+    "behaald": "03-12-2026",
+    "geldig_tot": "03-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "MED-2026-00294-S6D4": {
+    "naam": "Salma Drissi",
+    "geboortedatum": "21-04-2004",
+    "cursus": "Medicatie & Medicatieveiligheid",
+    "certificaatnummer": "MED-2026-00294",
+    "behaald": "03-12-2026",
+    "geldig_tot": "03-12-2027",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
   }
 }
