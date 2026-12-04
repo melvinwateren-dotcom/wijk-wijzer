@@ -8572,5 +8572,25 @@
     "geldig_tot": "02-12-2027",
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
+  },
+  "BHV-2026-00615-D2B2": {
+    "naam": "Daoud Ballouti",
+    "geboortedatum": "21-12-2004",
+    "cursus": "BHV / Bedrijfshulpverlening",
+    "certificaatnummer": "BHV-2026-00615",
+    "behaald": "10-12-2026",
+    "geldig_tot": "10-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "WB-2026-00272-D2B2": {
+    "naam": "Daoud Ballouti",
+    "geboortedatum": "21-12-2004",
+    "cursus": "Professionele Weerbaarheid",
+    "certificaatnummer": "WB-2026-00272",
+    "behaald": "10-12-2026",
+    "geldig_tot": "10-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
   }
 }
