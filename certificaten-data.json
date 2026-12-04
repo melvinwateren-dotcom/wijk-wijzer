@@ -8602,5 +8602,15 @@
     "geldig_tot": "27-11-2027",
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
+  },
+  "WB-2026-00273-S9J1": {
+    "naam": "Sara Jamal",
+    "geboortedatum": "01-01-2000",
+    "cursus": "Professionele Weerbaarheid",
+    "certificaatnummer": "WB-2026-00273",
+    "behaald": "14-12-2026",
+    "geldig_tot": "14-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
   }
 }
