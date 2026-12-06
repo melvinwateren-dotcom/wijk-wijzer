@@ -171,6 +171,26 @@ Voor een **HTML-e-mail** in huisstijl gebruik je `template-email-certificaat.htm
 (afspraakbevestiging BHV-cursus). Vul de hoofdletter-placeholders in; beide hebben al
 het nieuwe telefoonnummer 085 303 5849.
 
+## WhatsApp-bericht bij certificaten
+
+Geef bij afgeleverde certificaten een kort WhatsApp-bericht om mee te sturen.
+**Altijd zonder emoji's/emoticons.** Vetgedrukte datums met `*...*` mag (WhatsApp-opmaak).
+
+```
+Hoi [VOORNAAM],
+
+Hierbij je certificaten!
+
+*[Dag] [datum voluit]*
+- [Cursus] – geldig t/m [DD-MM-JJJJ]
+
+Wil je even controleren of je gegevens goed op de certificaten staan (naam, geboortedatum en datums)?
+
+Heb je een tweede toestel bij de hand? Scan dan ook even de QR-codes, zodat je zeker weet dat ze goed werken.
+
+Klopt er iets niet? Laat het gerust weten, dan passen we het direct aan.
+```
+
 ## Belangrijk
 
 - Certificaten zijn HTML-bestanden, ontworpen voor A4 liggend (landscape) printen
