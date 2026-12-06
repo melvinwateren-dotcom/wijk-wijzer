@@ -8682,5 +8682,25 @@
     "geldig_tot": "04-12-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
+  },
+  "HPL-2026-00033-S9B1": {
+    "naam": "Sumera Butt-Hamdard",
+    "geboortedatum": "17-04-1985",
+    "cursus": "Helpende Plus Bijscholing",
+    "certificaatnummer": "HPL-2026-00033",
+    "behaald": "17-12-2026",
+    "geldig_tot": "17-12-2028",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
+  },
+  "BHV-2026-00618-S9B1": {
+    "naam": "Sumera Butt-Hamdard",
+    "geboortedatum": "17-04-1985",
+    "cursus": "BHV / Bedrijfshulpverlening",
+    "certificaatnummer": "BHV-2026-00618",
+    "behaald": "08-12-2026",
+    "geldig_tot": "08-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
   }
 }
