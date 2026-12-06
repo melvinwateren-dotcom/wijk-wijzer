@@ -8662,5 +8662,25 @@
     "geldig_tot": "15-09-2027",
     "instructeur": "Wendy Tiemens",
     "plaats": "Utrecht"
+  },
+  "BHV-2026-00617-K9T4": {
+    "naam": "Khalid Tahiri",
+    "geboortedatum": "08-03-1990",
+    "cursus": "BHV / Bedrijfshulpverlening",
+    "certificaatnummer": "BHV-2026-00617",
+    "behaald": "04-12-2026",
+    "geldig_tot": "04-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
+  },
+  "AGR-2026-00045-K9T4": {
+    "naam": "Khalid Tahiri",
+    "geboortedatum": "08-03-1990",
+    "cursus": "Agressiehantering",
+    "certificaatnummer": "AGR-2026-00045",
+    "behaald": "04-12-2026",
+    "geldig_tot": "04-12-2027",
+    "instructeur": "Ilias El Allati",
+    "plaats": "Utrecht"
   }
 }
