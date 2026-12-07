@@ -8722,5 +8722,15 @@
     "geldig_tot": "02-12-2027",
     "instructeur": "Ilias El Allati",
     "plaats": "Utrecht"
+  },
+  "MED-2026-00298-N7A0": {
+    "naam": "Nassim Aynaw",
+    "geboortedatum": "19-05-1987",
+    "cursus": "Medicatie & Medicatieveiligheid",
+    "certificaatnummer": "MED-2026-00298",
+    "behaald": "07-12-2026",
+    "geldig_tot": "07-12-2027",
+    "instructeur": "Wendy Tiemens",
+    "plaats": "Utrecht"
   }
 }
